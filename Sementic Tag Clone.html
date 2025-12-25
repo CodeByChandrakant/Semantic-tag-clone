@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sementic Tag Clone</title>
+    <style>
+      body {
+        font-family: Arial;
+      }
+
+      header {
+        background-color: rgb(232, 133, 165);
+        display: flex;
+        justify-content: center;
+        font-size: 50px;
+        border-radius: 5px;
+        margin-bottom: 10px;
+      }
+
+      nav {
+        background-color: rgb(61, 220, 183);
+        display: flex;
+        justify-content: center;
+        font-size: 25px;
+        border-radius: 5px;
+        margin-bottom: 10px;
+      }
+
+      .bottom-div {
+        display: flex;
+        height: 500px;
+
+      }
+
+      aside {
+        border-radius: 5px;
+        background-color: lightpink;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 25px;
+        margin-bottom: 10px;
+        width: 100px;
+        height: 100%;
+      }
+
+      main {
+        border-radius: 5px;
+        background-color: lightskyblue;
+        display: flex;
+        justify-content: center;
+        position: relative;
+        margin-left: 10px;
+        flex: 1;
+      }
+
+      .main-text {
+        font-size: 20px;
+        position: absolute;
+        top: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        
+      }
+      .article-text{
+        font-size: 20px;
+        padding-top: 10px;
+      }
+
+      article {
+        background-color: rgb(6, 140, 192);
+        border-radius: 5px;
+        width: 80%;
+        height: 80%;
+        margin-top: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+    
+      figure {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 20px;
+        width: 80%;
+        height: 40%;
+        background-color: yellow;
+      }
+      p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 20px;
+        width: 80%;
+        height: 40%;
+        background-color: rgb(56, 208, 142);
+      }
+
+      section {
+        background-color: rgb(63, 116, 237);
+        position: absolute;
+        bottom: 10px;
+        left: 10px;
+        right: 10px;
+        height: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      footer {
+        background-color: rgb(177, 58, 251);
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 5px;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+
+  <body style="padding-bottom: 3000px">
+    <header>Div</header>
+    <nav>Nav</nav>
+    <div class="bottom-div">
+      <aside>Aside</aside>
+
+      <main>
+        <span class="main-text">Main</span>
+        <article>
+          <span class="article-text">Article</span>
+          <figure>Figure</figure>
+          <p>Paragraph</p>
+        </article>
+
+        <section>Section</section>
+      </main>
+    </div>
+    <footer>Footer</footer>
+  </body>
+</html>
